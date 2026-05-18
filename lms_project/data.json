@@ -1,1 +1,177 @@
-﻿[{"model": "sessions.session", "pk": "1vrxq2iaucut2imy96c0lvt1n8upqgrx", "fields": {"session_data": "e30:1wDJHh:dxfq0yvSnH-J6i8n2b43W15_TPHj-qVC-t0Bo57VzNM", "expire_date": "2026-04-30T09:45:17.817Z"}}, {"model": "sessions.session", "pk": "nb8iiqy2px58rl1edy81spyd9p0c4pb7", "fields": {"session_data": "e30:1wDJMZ:hogsWu1MH7U7vuwNfvtKPcJCSt_xEgrx9dq7MpoR8s8", "expire_date": "2026-04-30T09:50:19.956Z"}}, {"model": "sessions.session", "pk": "q4g1a4tztpxua4vqe4v9gax8wzoli6dw", "fields": {"session_data": ".eJxVjEEOwiAQRe_C2hAYaAou3XsGMjAzUjU0Ke3KeHdt0oVu_3vvv1TCba1p67ykidRZWXX63TKWB7cd0B3bbdZlbusyZb0r-qBdX2fi5-Vw_w4q9vqtfXQsQk6soxwDsUWJEAMwCHnkIgNExlHAG6YwGBjRQslijSN0Wb0_Dro47g:1wOubD:MY0bTlffA8KUbB2RKqntHtMp7TXkDh6ei3mV4LoEN7k", "expire_date": "2026-06-01T09:49:23.323Z"}}, {"model": "accounts.user", "fields": {"password": "pbkdf2_sha256$870000$x0Q9hCtTKIstCnq6mkWpjB$s/90FQtc1B5N3ePseKcLB93vDksdhTyxdPtaBHg6vL4=", "last_login": "2026-05-18T09:49:23.318Z", "is_superuser": true, "username": "Prady", "first_name": "", "last_name": "", "is_staff": true, "is_active": true, "date_joined": "2026-04-16T09:44:06.476Z", "role": "", "email": "arakeripradyumna14@gmail.com", "active_session_key": "q4g1a4tztpxua4vqe4v9gax8wzoli6dw", "last_login_ip": "127.0.0.1", "last_login_device": "Chrome on Windows", "is_disabled": false, "groups": [], "user_permissions": []}}, {"model": "accounts.user", "fields": {"password": "pbkdf2_sha256$1200000$2JEI0nIfweyPDeDFPbcjcp$k0JKZvbWAmbqr/J6aII10QVoCcFUy112rbs+hACDfY8=", "last_login": "2026-05-15T05:57:28.730Z", "is_superuser": false, "username": "the_student", "first_name": "", "last_name": "", "is_staff": false, "is_active": true, "date_joined": "2026-04-16T09:45:16.797Z", "role": "student", "email": "stud@gmail.com", "active_session_key": null, "last_login_ip": null, "last_login_device": null, "is_disabled": false, "groups": [], "user_permissions": []}}, {"model": "accounts.user", "fields": {"password": "pbkdf2_sha256$1200000$mrodreDDT5pNkbN5k85KVm$IyU90OfVI5lNIz5lzXPTgXj9MPcWhvf+4Ln5Gp5+B1g=", "last_login": "2026-05-15T05:56:29.587Z", "is_superuser": false, "username": "the_trainer", "first_name": "", "last_name": "", "is_staff": false, "is_active": true, "date_joined": "2026-04-16T09:50:19.479Z", "role": "trainer", "email": "trainer@gmail.com", "active_session_key": null, "last_login_ip": null, "last_login_device": null, "is_disabled": false, "groups": [], "user_permissions": []}}, {"model": "accounts.user", "fields": {"password": "pbkdf2_sha256$1200000$Y744ZwI2h5hTYumRlwCL1K$xetoXxG4cLDmV/jxmufakAQEemGJye/Qs7K8CKa/2Xo=", "last_login": "2026-04-23T13:44:19.504Z", "is_superuser": false, "username": "trainer2", "first_name": "", "last_name": "", "is_staff": false, "is_active": true, "date_joined": "2026-04-23T13:23:32.112Z", "role": "trainer", "email": "trainer2@gmail.com", "active_session_key": null, "last_login_ip": null, "last_login_device": null, "is_disabled": false, "groups": [], "user_permissions": []}}, {"model": "courses.course", "pk": 8, "fields": {"title": "Django", "trainer": ["trainer@gmail.com"], "created_by": ["arakeripradyumna14@gmail.com"], "students": [["stud@gmail.com"]]}}, {"model": "courses.video", "pk": 4, "fields": {"course": 8, "title": "Django Basics", "youtube_link": "https://youtu.be/rHux0gMZ3Eg"}}, {"model": "courses.video", "pk": 5, "fields": {"course": 8, "title": "React Tutorial", "youtube_link": "https://www.bing.com/videos/riverview/relatedvideo?q=react+tutorial&&mid=4E30B02B13C6F3083A6C4E30B02B13C6F3083A6C&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUC4SVo0Ue36XCfOyb5Lh1viQ&FORM=VRDGAR"}}, {"model": "courses.video", "pk": 6, "fields": {"course": 8, "title": "Javascript", "youtube_link": "https://youtu.be/W6NZfCO5SIk?si=V9SjqI3fjZ-mma2C"}}, {"model": "admin.logentry", "pk": 1, "fields": {"action_time": "2026-04-29T12:52:00.832Z", "user": ["arakeripradyumna14@gmail.com"], "content_type": ["courses", "video"], "object_id": "2", "object_repr": "", "action_flag": 3, "change_message": ""}}, {"model": "admin.logentry", "pk": 2, "fields": {"action_time": "2026-04-29T12:52:21.419Z", "user": ["arakeripradyumna14@gmail.com"], "content_type": ["courses", "video"], "object_id": "1", "object_repr": "Django for beginners", "action_flag": 2, "change_message": "[{\"changed\": {\"fields\": [\"Title\"]}}]"}}]
+[
+  {
+    "model": "sessions.session",
+    "pk": "1vrxq2iaucut2imy96c0lvt1n8upqgrx",
+    "fields": {
+      "session_data": "e30:1wDJHh:dxfq0yvSnH-J6i8n2b43W15_TPHj-qVC-t0Bo57VzNM",
+      "expire_date": "2026-04-30T09:45:17.817Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "nb8iiqy2px58rl1edy81spyd9p0c4pb7",
+    "fields": {
+      "session_data": "e30:1wDJMZ:hogsWu1MH7U7vuwNfvtKPcJCSt_xEgrx9dq7MpoR8s8",
+      "expire_date": "2026-04-30T09:50:19.956Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "q4g1a4tztpxua4vqe4v9gax8wzoli6dw",
+    "fields": {
+      "session_data": ".eJxVjEEOwiAQRe_C2hAYaAou3XsGMjAzUjU0Ke3KeHdt0oVu_3vvv1TCba1p67ykidRZWXX63TKWB7cd0B3bbdZlbusyZb0r-qBdX2fi5-Vw_w4q9vqtfXQsQk6soxwDsUWJEAMwCHnkIgNExlHAG6YwGBjRQslijSN0Wb0_Dro47g:1wOubD:MY0bTlffA8KUbB2RKqntHtMp7TXkDh6ei3mV4LoEN7k",
+      "expire_date": "2026-06-01T09:49:23.323Z"
+    }
+  },
+  {
+    "model": "accounts.user",
+    "fields": {
+      "password": "pbkdf2_sha256$870000$x0Q9hCtTKIstCnq6mkWpjB$s/90FQtc1B5N3ePseKcLB93vDksdhTyxdPtaBHg6vL4=",
+      "last_login": "2026-05-18T09:49:23.318Z",
+      "is_superuser": true,
+      "username": "Prady",
+      "first_name": "",
+      "last_name": "",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-04-16T09:44:06.476Z",
+      "role": "",
+      "email": "arakeripradyumna14@gmail.com",
+      "active_session_key": "q4g1a4tztpxua4vqe4v9gax8wzoli6dw",
+      "last_login_ip": "127.0.0.1",
+      "last_login_device": "Chrome on Windows",
+      "is_disabled": false,
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$2JEI0nIfweyPDeDFPbcjcp$k0JKZvbWAmbqr/J6aII10QVoCcFUy112rbs+hACDfY8=",
+      "last_login": "2026-05-15T05:57:28.730Z",
+      "is_superuser": false,
+      "username": "the_student",
+      "first_name": "",
+      "last_name": "",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-04-16T09:45:16.797Z",
+      "role": "student",
+      "email": "stud@gmail.com",
+      "active_session_key": null,
+      "last_login_ip": null,
+      "last_login_device": null,
+      "is_disabled": false,
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$mrodreDDT5pNkbN5k85KVm$IyU90OfVI5lNIz5lzXPTgXj9MPcWhvf+4Ln5Gp5+B1g=",
+      "last_login": "2026-05-15T05:56:29.587Z",
+      "is_superuser": false,
+      "username": "the_trainer",
+      "first_name": "",
+      "last_name": "",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-04-16T09:50:19.479Z",
+      "role": "trainer",
+      "email": "trainer@gmail.com",
+      "active_session_key": null,
+      "last_login_ip": null,
+      "last_login_device": null,
+      "is_disabled": false,
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.user",
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$Y744ZwI2h5hTYumRlwCL1K$xetoXxG4cLDmV/jxmufakAQEemGJye/Qs7K8CKa/2Xo=",
+      "last_login": "2026-04-23T13:44:19.504Z",
+      "is_superuser": false,
+      "username": "trainer2",
+      "first_name": "",
+      "last_name": "",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-04-23T13:23:32.112Z",
+      "role": "trainer",
+      "email": "trainer2@gmail.com",
+      "active_session_key": null,
+      "last_login_ip": null,
+      "last_login_device": null,
+      "is_disabled": false,
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "courses.course",
+    "pk": 8,
+    "fields": {
+      "title": "Django",
+      "trainer": ["trainer@gmail.com"],
+      "created_by": ["arakeripradyumna14@gmail.com"],
+      "students": [["stud@gmail.com"]]
+    }
+  },
+  {
+    "model": "courses.video",
+    "pk": 4,
+    "fields": {
+      "course": 8,
+      "title": "Django Basics",
+      "youtube_link": "https://youtu.be/rHux0gMZ3Eg"
+    }
+  },
+  {
+    "model": "courses.video",
+    "pk": 5,
+    "fields": {
+      "course": 8,
+      "title": "React Tutorial",
+      "youtube_link": "https://www.bing.com/videos/riverview/relatedvideo?q=react+tutorial&&mid=4E30B02B13C6F3083A6C4E30B02B13C6F3083A6C&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUC4SVo0Ue36XCfOyb5Lh1viQ&FORM=VRDGAR"
+    }
+  },
+  {
+    "model": "courses.video",
+    "pk": 6,
+    "fields": {
+      "course": 8,
+      "title": "Javascript",
+      "youtube_link": "https://youtu.be/W6NZfCO5SIk?si=V9SjqI3fjZ-mma2C"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+      "action_time": "2026-04-29T12:52:00.832Z",
+      "user": ["arakeripradyumna14@gmail.com"],
+      "content_type": ["courses", "video"],
+      "object_id": "2",
+      "object_repr": "",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+      "action_time": "2026-04-29T12:52:21.419Z",
+      "user": ["arakeripradyumna14@gmail.com"],
+      "content_type": ["courses", "video"],
+      "object_id": "1",
+      "object_repr": "Django for beginners",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Title\"]}}]"
+    }
+  }
+]
